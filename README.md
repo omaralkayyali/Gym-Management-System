@@ -5,12 +5,14 @@ Course project for **Visual Programming (0130232)** – Al-Zaytoonah University 
 
 ## Project phases
 
-| Phase | Deliverable | Status |
+| Phase | Deliverable | Folder |
 |---|---|---|
-| 1 | Requirements document | Done – see `docs/` |
-| 2 | Wireframes (draw.io) | Done – see `docs/wireframes/` |
-| 3 | Java Swing prototype (non-functional) | Done |
+| 1 | Requirements document | [`Phase1-Requirements`](Phase1-Requirements) |
+| 2 | Wireframes (draw.io) | [`Phase2-Wireframes`](Phase2-Wireframes) |
+| 3 | Java Swing prototype (non-functional) | [`Phase3-Swing-Prototype`](Phase3-Swing-Prototype) – source code in [`src`](src) |
 | 4 | Fully functional system (database) | In progress |
+
+Each phase folder has the Word document (and a PDF copy). The document of every phase adds a new section to the previous one.
 
 ## Screens
 
@@ -22,11 +24,11 @@ Course project for **Visual Programming (0130232)** – Al-Zaytoonah University 
 | Subscriptions | Create, renew and cancel subscriptions, filter by status |
 | Trainers | Manage trainers (admin only) |
 
-![Login](screenshots/01-login.png)
-![Dashboard](screenshots/02-dashboard.png)
-![Members](screenshots/03-members.png)
-![Subscriptions](screenshots/04-subscriptions.png)
-![Trainers](screenshots/05-trainers.png)
+![Login](Phase3-Swing-Prototype/screenshots/01-login.png)
+![Dashboard](Phase3-Swing-Prototype/screenshots/02-dashboard.png)
+![Members](Phase3-Swing-Prototype/screenshots/03-members.png)
+![Subscriptions](Phase3-Swing-Prototype/screenshots/04-subscriptions.png)
+![Trainers](Phase3-Swing-Prototype/screenshots/05-trainers.png)
 
 ## How to run
 
